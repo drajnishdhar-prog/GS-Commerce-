@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Allow AI search crawlers for better visibility in AI answers
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Update with your final custom domain once connected
+Sitemap: https://gscommercevaranasi.com/sitemap.xml
